@@ -1,0 +1,2 @@
+### index.html
+This is a basic parent html. It sets the initial `theme.css` which format how buttons look and where the child iframe should fill up. Currently, while changing pages, the iframe will change, but to the user the URL will stay the same. This can be modified if the dev team working on the file wishes to change this mechanism.
