@@ -1,4 +1,4 @@
-##Introduction
+### Introduction
 The `db/ieee_api.php` file is responsible for pulling data from the [IEEE API](http://ieeexplore.ieee.org/gateway/).
 
 ### API
