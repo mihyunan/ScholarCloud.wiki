@@ -1,0 +1,2 @@
+### Introduction
+The `db/search.php` file is responsible for merging the results from the `db/ACM_Parser.php` and the `db/ieee_api.php`. This file will also use `db/documentparser.php` to download and parse each pdf article from the ACM and IEEE libraries.
